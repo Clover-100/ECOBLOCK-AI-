@@ -1,0 +1,6 @@
+{
+  "name": "에코블록 (EcoBlock)",
+  "description": "10x10 블록 세계에서 환경과 생물의 균형을 맞춰 스스로 살아가는 생태계를 창조하는 시뮬레이션 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
